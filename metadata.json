@@ -1,0 +1,6 @@
+{
+  "name": "Backrooms: Level 0 Survival FPS",
+  "description": "3D First-Person Backrooms survival horror game with AI monster pathfinding, sound detection, crouch stealth, grab-lift-slam attacks, and full mobile/PC customizable controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
